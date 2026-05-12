@@ -13,7 +13,7 @@
             </div>
             <div class="flex">
               <Bot :size="30" />
-              <ManusLogoTextIcon />
+              <HippoGeniusLogoTextIcon />
             </div>
           </div>
           <div class="flex items-center gap-2">
@@ -78,7 +78,7 @@ import ChatBox from '../components/ChatBox.vue';
 import { createSession } from '../api/agent';
 import { showErrorToast } from '../utils/toast';
 import { Bot, PanelLeft, Github } from 'lucide-vue-next';
-import ManusLogoTextIcon from '../components/icons/ManusLogoTextIcon.vue';
+import HippoGeniusLogoTextIcon from '../components/icons/HippoGeniusLogoTextIcon.vue';
 import type { FileInfo } from '../api/file';
 import { useLeftPanel } from '../composables/useLeftPanel';
 import { useFilePanel } from '../composables/useFilePanel';
@@ -95,7 +95,7 @@ const { toggleLeftPanel, isLeftPanelShow } = useLeftPanel();
 const { hideFilePanel } = useFilePanel();
 const { currentUser } = useAuth();
 const showGithubButton = ref(false);
-const githubRepositoryUrl = ref('https://github.com/simpleyyt/ai-manus');
+const githubRepositoryUrl = ref('https://github.com/simpleyyt/ai-hippogenius');
 
 // Get first letter of user's fullname for avatar display
 const avatarLetter = computed(() => {

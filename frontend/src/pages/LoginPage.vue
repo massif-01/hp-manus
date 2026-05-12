@@ -5,7 +5,7 @@
         <a href="/">
           <div class="flex">
             <Bot :size="30" />
-            <ManusLogoTextIcon />
+            <HippoGeniusLogoTextIcon />
           </div>
         </a>
       </div>
@@ -18,22 +18,22 @@
             <Bot :size="80" />
           </div>
           <h1 class="text-[20px] font-bold text-center text-[var(--text-primary)] max-sm:text-[18px]">
-            {{ 
-              isResettingPassword ? t('Reset Password') 
-              : isRegistering ? t('Register to Manus') 
-              : t('Login to Manus') 
+            {{
+              isResettingPassword ? t('Reset Password')
+              : isRegistering ? t('Register to HippoGenius')
+              : t('Login to HippoGenius')
             }}
           </h1>
         </div>
       </div>
-      <LoginForm v-if="!isRegistering && !isResettingPassword" 
-        @success="handleLoginSuccess" 
-        @switch-to-register="switchToRegister" 
+      <LoginForm v-if="!isRegistering && !isResettingPassword"
+        @success="handleLoginSuccess"
+        @switch-to-register="switchToRegister"
         @switch-to-reset="switchToReset" />
-      <RegisterForm v-else-if="isRegistering && !isResettingPassword" 
-        @success="handleLoginSuccess" 
+      <RegisterForm v-else-if="isRegistering && !isResettingPassword"
+        @success="handleLoginSuccess"
         @switch-to-login="switchToLogin" />
-      <ResetPasswordForm v-else-if="isResettingPassword" 
+      <ResetPasswordForm v-else-if="isResettingPassword"
         @back-to-login="switchToLogin" />
     </div>
   </div>
@@ -44,7 +44,7 @@ import { ref, onMounted, watch } from 'vue'
 import { useRouter } from 'vue-router'
 import { useI18n } from 'vue-i18n'
 import { Bot } from 'lucide-vue-next'
-import ManusLogoTextIcon from '@/components/icons/ManusLogoTextIcon.vue'
+import HippoGeniusLogoTextIcon from '@/components/icons/HippoGeniusLogoTextIcon.vue'
 import LoginForm from '@/components/login/LoginForm.vue'
 import RegisterForm from '@/components/login/RegisterForm.vue'
 import ResetPasswordForm from '@/components/login/ResetPasswordForm.vue'
